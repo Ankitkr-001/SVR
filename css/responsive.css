@@ -1,0 +1,355 @@
+/* ==========================================================================
+   PREMIER SCHOOLS EXHIBITION - RESPONSIVE.CSS
+   Breakpoints: Laptop (≤ 1200px) | Tablet Landscape (≤ 1024px) | Tablet Portrait (≤ 768px) | Mobile (≤ 480px)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. LAPTOP BREAKPOINT (max-width: 1200px)
+   ========================================================================== */
+@media (max-width: 1200px) {
+  :root {
+    --container-padding: var(--space-32);
+  }
+
+  .hero {
+    padding: var(--space-48) 0;
+  }
+  .hero__container {
+    gap: var(--space-24);
+  }
+}
+
+/* ==========================================================================
+   2. TABLET LANDSCAPE BREAKPOINT (max-width: 1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  :root {
+    --container-padding: var(--space-24);
+  }
+
+  .hero__container {
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-24);
+  }
+  .hero__ovals {
+    display: none;
+  }
+
+  /* Stats Grid */
+  .stats__container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-32);
+  }
+
+  /* Choose School Category Grid */
+  .choose-school__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-20);
+  }
+
+  /* Footer Layout */
+  .footer__container {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: var(--space-48);
+  }
+
+  .footer__brand-col {
+    grid-column: span 2;
+    margin-bottom: var(--space-16);
+  }
+}
+
+/* ==========================================================================
+   3. TABLET PORTRAIT BREAKPOINT (max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  :root {
+    --container-padding: var(--space-20);
+    --section-padding-y: var(--space-48);
+  }
+
+  /* Header adjustments */
+  .header__container {
+    padding: var(--space-12) var(--container-padding);
+  }
+
+  .header__logo-img {
+    height: 40px;
+  }
+
+  .header__cta-btn {
+    font-size: 0.813rem;
+  }
+
+  .header__cta-icon-box {
+    padding: var(--space-6) var(--space-10);
+  }
+
+  .header__cta-text {
+    padding: var(--space-6) var(--space-12);
+  }
+
+  .hero {
+    padding: var(--space-64) 0 var(--space-48) 0;
+  }
+  .hero__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+    text-align: center;
+  }
+  .hero__content-slider {
+    align-items: center;
+    text-align: center;
+  }
+  .hero__slide {
+    align-items: center;
+  }
+  .hero__slider-controls {
+    align-self: center;
+  }
+  .hero__title {
+    text-align: center;
+  }
+  .hero__subtitle {
+    margin-bottom: var(--space-20);
+  }
+  .hero__form-container {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  /* Form spacing adjustments */
+  .register-form {
+    padding: var(--space-24) var(--space-20);
+  }
+
+  .register-form__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .register-form__group--full-width {
+    grid-column: span 1;
+  }
+
+  /* Pre-Schedule Banner */
+  .pre-schedule {
+    padding: var(--space-64) 0;
+    min-height: auto;
+  }
+
+  .pre-schedule__content {
+    max-width: 100%;
+  }
+
+  /* Exhibition track swipeable hint */
+  .benefits__track-wrapper {
+    padding-bottom: var(--space-16);
+  }
+}
+
+/* ==========================================================================
+   4. MOBILE BREAKPOINT (max-width: 576px)
+   ========================================================================== */
+@media (max-width: 576px) {
+  :root {
+    --container-padding: var(--space-16);
+    --section-padding-y: var(--space-40);
+  }
+  /* Header logo scaling on mobile */
+  .header__logo-container {
+    width: 60px;
+    height: 36px;
+  }
+
+  .header__logo-link {
+    top: -6px;
+  }
+
+  .header__logo-img {
+    width: 60px;
+    height: 60px;
+  }
+
+  /* Scrolled mobile logo */
+  .header--scrolled .header__logo-container {
+    width: 50px;
+  }
+
+  .header--scrolled .header__logo-link {
+    top: -4px;
+  }
+
+  .header--scrolled .header__logo-img {
+    width: 50px;
+    height: 50px;
+  }
+  .header__cta-btn {
+    font-size: 0.75rem;
+  }
+
+  .header__cta-icon-box {
+    padding: var(--space-4) var(--space-8);
+  }
+
+  .header__cta-text {
+    padding: var(--space-4) var(--space-10);
+    letter-spacing: 0;
+  }
+
+  .hero__title {
+    font-size: 1.75rem;
+  }
+
+  .hero__slides-track {
+    height: 330px;
+  }
+
+  .hero__badge {
+    flex-direction: column;
+    border-radius: var(--radius-lg);
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .hero__badge-left {
+    border-right: none;
+    border-bottom: 1px solid rgba(27, 10, 92, 0.15);
+    padding: var(--space-10) var(--space-16);
+  }
+  .hero__badge-right {
+    padding: var(--space-10) var(--space-16);
+  }
+
+  .hero__ovals {
+    height: 260px;
+  }
+  /* Stats single-column stacking */
+  .stats {
+    padding: var(--space-32) 0;
+  }
+
+  .stats__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-20);
+  }
+
+  .stats__item {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--space-16) 0;
+  }
+  .stats__wreath-wrapper {
+    width: 180px;
+    height: 150px;
+  }
+  /* Schools Marquee scale */
+  .schools__marquee-item {
+    width: 140px;
+    height: 70px;
+    padding: var(--space-8);
+  }
+
+  /* Choose School horizontal snap slider */
+  .choose-school__slider {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    margin-left: calc(-1 * var(--container-padding));
+    margin-right: calc(-1 * var(--container-padding));
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
+
+  .choose-school__slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .choose-school__grid {
+    display: flex;
+    gap: var(--space-16);
+    width: max-content;
+    padding-bottom: var(--space-16);
+  }
+
+  .choose-school__card {
+    width: 280px;
+    height: 360px;
+    scroll-snap-align: center;
+  }
+
+  /* Keep descriptions visible on mobile for tap layouts */
+  .choose-school__card-content {
+    transform: translateY(0);
+  }
+
+  .choose-school__card-desc {
+    opacity: 1;
+  }
+
+  /* Benefits swipeable slider scale */
+  .benefits__card {
+    width: 270px;
+    padding: var(--space-24) var(--space-16);
+  }
+
+  /* Pre-Schedule adjustments */
+  .pre-schedule__subtitle {
+    font-size: 0.813rem;
+  }
+
+  .pre-schedule__accent {
+    font-size: 0.875rem;
+    padding: var(--space-6) var(--space-16);
+    margin-bottom: var(--space-24);
+  }
+
+  .pre-schedule__cta-text {
+    padding: 0 var(--space-16);
+    font-size: 0.875rem;
+  }
+
+  .pre-schedule__cta-icon-box {
+    padding: var(--space-12);
+  }
+
+  /* Footer responsiveness */
+  .footer {
+    padding: var(--space-48) 0 0 0;
+  }
+
+  .footer__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+    padding-bottom: var(--space-32);
+  }
+
+  .footer__brand-col {
+    grid-column: span 1;
+    text-align: center;
+    margin-bottom: 0;
+  }
+
+  .footer__logo-img {
+    margin: 0 auto;
+  }
+
+  .footer__social-col {
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Floating button text hide */
+  .restart-btn {
+    bottom: var(--space-16);
+    right: var(--space-16);
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .restart-btn__text {
+    display: none;
+  }
+}

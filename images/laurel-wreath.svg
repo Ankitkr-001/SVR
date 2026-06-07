@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C59B27" />
+      <stop offset="30%" stop-color="#E8C35E" />
+      <stop offset="70%" stop-color="#FBE599" />
+      <stop offset="100%" stop-color="#C59B27" />
+    </linearGradient>
+    <filter id="subtle-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <g filter="url(#subtle-shadow)">
+    <!-- Left Stem -->
+    <path d="M 112 170 C 65 170, 35 130, 35 95 C 35 60, 68 32, 95 28" fill="none" stroke="url(#gold-grad)" stroke-width="2.5" stroke-linecap="round" />
+    
+    <!-- Right Stem -->
+    <path d="M 128 170 C 175 170, 205 130, 205 95 C 205 60, 172 32, 145 28" fill="none" stroke="url(#gold-grad)" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Ribbon / Bow at Bottom -->
+    <path d="M 110 168 C 115 165, 125 165, 130 168 C 126 172, 114 172, 110 168 Z" fill="url(#gold-grad)" />
+    <path d="M 110 168 C 100 165, 95 175, 102 182 C 105 178, 108 172, 110 168 Z" fill="url(#gold-grad)" />
+    <path d="M 130 168 C 140 165, 145 175, 138 182 C 135 178, 132 172, 130 168 Z" fill="url(#gold-grad)" />
+
+    <!-- Left Leaves (grouped and rotated for natural placement) -->
+    <!-- Leaf 1 (bottom) -->
+    <path d="M 100 166 C 88 165, 82 155, 90 150 C 98 152, 102 160, 100 166 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 2 -->
+    <path d="M 82 155 C 70 152, 65 140, 75 136 C 82 138, 86 148, 82 155 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 3 -->
+    <path d="M 66 140 C 53 135, 50 122, 60 119 C 68 122, 70 132, 66 140 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 4 -->
+    <path d="M 53 122 C 40 116, 40 102, 50 100 C 58 102, 58 114, 53 122 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 5 -->
+    <path d="M 46 102 C 35 94, 38 80, 48 80 C 54 84, 53 96, 46 102 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 6 -->
+    <path d="M 47 82 C 40 72, 45 58, 55 60 C 59 66, 55 77, 47 82 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 7 -->
+    <path d="M 55 64 C 50 52, 58 40, 67 44 C 69 51, 62 60, 55 64 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 8 -->
+    <path d="M 70 48 C 68 35, 78 26, 86 31 C 86 39, 78 46, 70 48 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 9 (top) -->
+    <path d="M 88 36 C 89 22, 100 16, 105 24 C 102 31, 95 36, 88 36 Z" fill="url(#gold-grad)" />
+
+    <!-- Right Leaves -->
+    <!-- Leaf 1 (bottom) -->
+    <path d="M 140 166 C 152 165, 158 155, 150 150 C 142 152, 138 160, 140 166 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 2 -->
+    <path d="M 158 155 C 170 152, 175 140, 165 136 C 158 138, 154 148, 158 155 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 3 -->
+    <path d="M 174 140 C 187 135, 190 122, 180 119 C 172 122, 170 132, 174 140 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 4 -->
+    <path d="M 187 122 C 200 116, 200 102, 190 100 C 182 102, 182 114, 187 122 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 5 -->
+    <path d="M 194 102 C 205 94, 202 80, 192 80 C 186 84, 187 96, 194 102 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 6 -->
+    <path d="M 193 82 C 200 72, 195 58, 185 60 C 181 66, 185 77, 193 82 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 7 -->
+    <path d="M 185 64 C 190 52, 182 40, 173 44 C 171 51, 178 60, 185 64 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 8 -->
+    <path d="M 170 48 C 172 35, 162 26, 154 31 C 154 39, 162 46, 170 48 Z" fill="url(#gold-grad)" />
+    <!-- Leaf 9 (top) -->
+    <path d="M 152 36 C 151 22, 140 16, 135 24 C 138 31, 145 36, 152 36 Z" fill="url(#gold-grad)" />
+  </g>
+</svg>
